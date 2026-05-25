@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-image: url(background.png);
+}
+
+main{
+    max-width: 1140px;
+    margin: auto;
+}
+
+header{ 
+    background-color: orange;
+    color: green;
+    text-align: center;
+}
+
+nav{
+    background-color: green;
+    padding: 5px;
+}
+
+nav ul li{
+    list-style-type: none;
+    float: left;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 0px 20px 0px 0px;
+}
+
+nav p{
+    color: orange;
+    padding: 0px 20px 0px 0px;
+}
